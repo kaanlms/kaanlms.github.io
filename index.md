@@ -24,7 +24,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/kaanlms/kaanlms.github.io/tree/main/labs/lab07-stacks-queues:) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/kaanlms/kaanlms.github.io/tree/main/labs/lab09-sorting:) |
 
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
 
 ---
 
