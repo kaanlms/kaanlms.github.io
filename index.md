@@ -49,4 +49,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 ---
 
 ## 💡 My favorite lab
-I enjoyed lab08-searching-hashing the most because it bridged theoretical Big-O efficiency with practical system design. Dealing with hash collisions and observing how a poorly chosen hash function degrades performance to $O(n)$ gave me a much deeper appreciation for designing balanced, high-throughput data structures.
+I enjoyed lab08-searching-hashing the most because it bridged theoretical Big-O efficiency with practical system design. Dealing with hash collisions and observing how a poorly chosen hash function degrades performance to O(n) gave me a much deeper appreciation for designing balanced, high-throughput data structures.
