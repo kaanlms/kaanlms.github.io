@@ -22,7 +22,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/kaanlms/kaanlms.github.io/tree/main/labs/lab04-array-list:) |
 | 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/kaanlms/kaanlms.github.io/tree/main/labs/lab06-array-linked-list-recursion:) |
 | 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/kaanlms/kaanlms.github.io/tree/main/labs/lab07-stacks-queues:) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/kaanlms/kaanlms.github.io/tree/main/labs/lab08-searching-hashing:) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/kaanlms/kaanlms.github.io/tree/main/labs/lab09-sorting:) |
 
 > Delete the rows of labs you did not do, and edit "What I built" in your own words.
@@ -49,4 +48,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 ---
 
 ## 💡 My favorite lab
-I enjoyed lab08-searching-hashing the most because it bridged theoretical Big-O efficiency with practical system design. Dealing with hash collisions and observing how a poorly chosen hash function degrades performance to O(n) gave me a much deeper appreciation for designing balanced, high-throughput data structures.
+I enjoyed lab06-array-linked-list-recursion the most because it challenged me to separate the abstract concept of a linked list from traditional pointer-based implementations. Managing free indices alongside recursive list operations gave me a much clearer perspective on low-level memory representation and algorithmic thinking.
